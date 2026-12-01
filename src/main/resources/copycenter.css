@@ -1,0 +1,31 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-text-fill: #243D55;
+    -fx-background-color: #F4F7FA;
+    -fx-accent: #456B8E;
+    -fx-focus-color: #456B8E;
+}
+.cabecera { -fx-background-color: #DCE8F4; -fx-padding: 16 24; }
+.titulo { -fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #243D55; }
+.contenido { -fx-padding: 16; }
+.tarjeta { -fx-padding: 12; -fx-background-color: white; -fx-background-radius: 8;
+    -fx-border-color: #D5E0EA; -fx-border-radius: 8; }
+.titulo-tarjeta { -fx-font-weight: bold; -fx-text-fill: #243D55; }
+.button { -fx-background-color: #456B8E; -fx-text-fill: white; -fx-padding: 8 14;
+    -fx-background-radius: 5; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #355675; }
+.button:focused { -fx-border-color: #243D55; -fx-border-width: 2; -fx-border-radius: 5; }
+.text-field, .combo-box { -fx-background-color: white; -fx-border-color: #A7BCCD;
+    -fx-border-radius: 4; -fx-padding: 6; }
+.text-field:focused, .combo-box:focused { -fx-border-color: #456B8E; -fx-border-width: 2; }
+.table-view { -fx-border-color: #D5E0EA; -fx-background-color: white; }
+.table-view .column-header { -fx-background-color: #E8F0F7; -fx-padding: 7; }
+.table-row-cell { -fx-cell-size: 32px; }
+.table-row-cell:selected { -fx-background-color: #456B8E; }
+.tab-pane .tab-header-area .tab-header-background { -fx-background-color: #F4F7FA; }
+.tab { -fx-padding: 8 18; }
+.tab:selected { -fx-background-color: #DCE8F4; }
+.mensaje { -fx-padding: 12 20; -fx-background-color: #E8F0F7; -fx-text-fill: #243D55; }
+.mensaje.error { -fx-background-color: #FFF1EA; -fx-text-fill: #8B2F13; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: #F4F7FA; }
